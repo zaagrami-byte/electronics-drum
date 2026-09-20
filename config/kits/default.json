@@ -1,0 +1,12 @@
+{
+  "name": "Default Kit (Sonic Pi samples, CC0)",
+  "samples": {
+    "snare": "sounds/snare.wav",
+    "kick": "sounds/kick.wav",
+    "hihat_closed": "sounds/hihat_closed.wav",
+    "hihat_open": "sounds/hihat_open.wav",
+    "tom": "sounds/tom.wav",
+    "crash": "sounds/crash.wav",
+    "ride": "sounds/ride.wav"
+  }
+}

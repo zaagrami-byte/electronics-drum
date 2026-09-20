@@ -1,0 +1,6 @@
+Samples de batterie issus du dépôt Sonic Pi
+https://github.com/sonic-pi-net/sonic-pi (dossier etc/samples)
+
+Licence : Creative Commons Zero (CC0 1.0) — domaine public.
+Sources originales : freesound.org (voir le README de etc/samples).
+Utilisation libre, y compris commerciale, sans attribution requise.
